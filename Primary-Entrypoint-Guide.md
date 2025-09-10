@@ -63,8 +63,8 @@ Output is the same as entrypoint 1.
 
 conda activate <your_ervmancer_env>
 
-ervmancer --r1 PATH_TO_R1 \ # required for the kmer step and normalization, if single stranded provide the single strand file using --s1.
- --r2 PATH_TO_R2 \ # required for the kmer step and normalization, if single stranded do not provide.
+ervmancer --r1 PATH_TO_R1 \ # required for the kmer step and normalization, if single stranded provide the single strand file using --s1.   
+    --r2 PATH_TO_R2 \ # required for the kmer step and normalization, if single stranded do not provide.   
     --b YOUR_MULTIMAPPED_SAM_FILE \  
     --kd path_to_zenodo_download/clean_kmer_31_60_percent_cutoff.pkl \  
     --keep_files \ # used to keep intermediate files. Otherwise, ALL files in the intermediate folder will be deleted.  
