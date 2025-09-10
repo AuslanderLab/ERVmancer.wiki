@@ -15,12 +15,12 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;User provided absolute path to CSV file with user-    
                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; provided read counts from other methods (see advanced methods)  
   --r1 R1               
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Absolute path to paired-end R1 fastq file for entrypoint 1. This file is  
-                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;also needed for normalization for entrypoint 2, and can be either single strand or paired   end for entrypoint 2.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Absolute path to paired-end R1 fastq file for entrypoint 1 and entrypoint 2. This file is  
+                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; needed in entrypoint 2 for the kmer step and normalization of the final result.
   --r2 R2               
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Absolute path to paired-end R2 fastq file for entrypoint 1.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Absolute path to paired-end R2 fastq file for entrypoint 1 and entrypoint 2.
   --s1 S1               
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Absolute path to single strand S1 fastq file for entrypoint 1.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Absolute path to single strand S1 fastq file for entrypoint 1 and entrypoint 2. This file is needed in entrypoint 2 for the kmer step and normalization of the final result. 
   --keep_files          
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Keeps intermediate outputs from Samtools, Bedtools, and Bowtie2 (use this to keep SAM files).  
   --num_cores NUM_CORES  
@@ -63,8 +63,9 @@ Output is the same as entrypoint 1.
 
 conda activate <your_ervmancer_env>
 
-ervmancer --r1 PATH_TO_R1 \ # required for normalization, if single stranded just provide the single strand file using --r1.  
-    -b YOUR_MULTIMAPPED_SAM_FILE \  
+ervmancer --r1 PATH_TO_R1 \ # required for the kmer step and normalization, if single stranded provide the single strand file using --s1.
+ --r2 PATH_TO_R2 \ # required for the kmer step and normalization, if single stranded do not provide.
+    --b YOUR_MULTIMAPPED_SAM_FILE \  
     --kd path_to_zenodo_download/clean_kmer_31_60_percent_cutoff.pkl \  
     --keep_files \ # used to keep intermediate files. Otherwise, ALL files in the intermediate folder will be deleted.  
     --output_dir YOUR_OUTPUT_DIRECTORY \  
