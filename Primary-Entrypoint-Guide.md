@@ -16,14 +16,11 @@
                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; provided read counts from other methods (see advanced methods)  
   --r1 R1               
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Absolute path to paired-end R1 fastq file for entrypoint 1 and entrypoint 2. This file is  
-                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; needed in entrypoint 2 for the kmer step and normalization of the final result.
-
+                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; needed in entrypoint 2 for the kmer step and normalization of the final result.   
   --r2 R2               
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Absolute path to paired-end R2 fastq file for entrypoint 1 and entrypoint 2.
-
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Absolute path to paired-end R2 fastq file for entrypoint 1 and entrypoint 2.   
   --s1 S1               
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Absolute path to single strand S1 fastq file for entrypoint 1 and entrypoint 2. This file is needed in entrypoint 2 for the kmer step and normalization of the final result. 
-
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Absolute path to single strand S1 fastq file for entrypoint 1 and entrypoint 2. This file is needed in entrypoint 2 for the kmer step and normalization of the final result.   
   --keep_files          
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Keeps intermediate outputs from Samtools, Bedtools, and Bowtie2 (use this to keep SAM files).  
   --num_cores NUM_CORES  
