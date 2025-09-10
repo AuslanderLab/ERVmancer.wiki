@@ -17,8 +17,10 @@
   --r1 R1               
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Absolute path to paired-end R1 fastq file for entrypoint 1 and entrypoint 2. This file is  
                         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; needed in entrypoint 2 for the kmer step and normalization of the final result.
+
   --r2 R2               
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Absolute path to paired-end R2 fastq file for entrypoint 1 and entrypoint 2.
+
   --s1 S1               
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Absolute path to single strand S1 fastq file for entrypoint 1 and entrypoint 2. This file is needed in entrypoint 2 for the kmer step and normalization of the final result. 
   --keep_files          
